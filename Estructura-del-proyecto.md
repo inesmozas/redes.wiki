@@ -21,6 +21,4 @@ Decidimos incorporarla en este fichero ya que consideramos que esta relacionada 
 Decidimos por tanto que este sea el fichero encargado de implementar las funciones necesarias para enviar archivos y recibirlos del servicio SecureBox.
 
 ###### securebox_client.py
-Este es el main del proyecto, en encargado de permitir 
-
-
+Este es el main del proyecto, en encargado de permitir acciones desde la línea de comandos.
