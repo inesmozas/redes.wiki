@@ -2,8 +2,13 @@
 
 Aquí cubrimos toda la información a cerca de la práctica 2 de Redes de Comunicaciones de la UAM, en la que se desarrollan los conocimientos sobre seguridad y criptografía desarrollando un servicio de almacenamiento seguro de ficheros, llamado SecureBox, accesible mediante una API REST.
 
-A continuación se muestran los contenidos de esta wiki, accesibles también desde la barra lateral.
 ***
-**Contenidos**
-- [Introduccion](#introduccion)
+**Introducción**
+- [Descripción de la práctica](#description)
+- [Desarrollo de la práctica](#development)
 ***
+
+### Descripción de la práctica {#description}
+123
+
+### Desarrollo de la práctica {#development}
