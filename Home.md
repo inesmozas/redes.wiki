@@ -1,4 +1,4 @@
-### Esta es la Wiki de la Practica 2 del curso de Redes de Comunicaciones de la UAM 2019
+### Wiki de la Practica 2 del curso de Redes de Comunicaciones de la UAM 2019
 
 Aquí cubrimos toda la información a cerca de la práctica 2 de Redes de Comunicaciones de la UAM, en la que se desarrollan los conocimientos sobre seguridad y criptografía.
 Utilizando un servicio de almacenamiento seguro de ficheros, llamado SecureBox, accesible mediante una API REST, diseñamos e implementamos un cliente que consuma el servicio proporcionado por el servidor y que permita una serie de acciones desde la línea de comandos.
