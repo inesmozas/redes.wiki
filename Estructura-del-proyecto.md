@@ -4,12 +4,12 @@ Para desarrollar esta proyecto comenzamos planteándonoslo como deberíamos sepa
 
 Decidimos separar el código en cuatro ficheros diferentes, cada uno de ellos encargado de implementar una funcionalidad concreta.
 
-##### cryptography.py
+###### cryptography.py
 
 
-##### users.py
+###### users.py
 Implementamos en éste todas las funcionalidades relacionadas con el usuario. Estas son aquellas que permiten gestionar las identidades de los usuarios 
 
-##### files.py
+###### files.py
 
-##### securebox_client.py
+###### securebox_client.py
